@@ -42,7 +42,7 @@
     );
 
     var lines = [];
-    lines.push('{\\rtf1\\ansi\\deff0 {\\fonttbl {\\f0 Times New Roman;}}');
+    lines.push('{\\rtf1\\ansi\\deff0 {\\fonttbl {\\f0 Calibri;}}');
     lines.push('\\viewkind4\\uc1\\pard\\f0\\fs24\\qc\\b ' + escapeRtf(name) + '\\b0\\par');
     lines.push('\\qc CURRICULUM VITAE\\par\\par');
     lines.push('\\qc ' + escapeRtf(contact.join('  |  ')) + '\\par\\par');
