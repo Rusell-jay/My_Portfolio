@@ -65,12 +65,12 @@ porfolio/
 | Role | BS Information Technology Student | Meta tags, JSON-LD, hero, about card |
 | School | Northern Bukidnon State College | Hero, about, experience, education, résumé, JSON-LD |
 | Focus | Networking | Hero, about, skills, experience, education, résumé, JSON-LD |
-| Email | `20201498@nbsc.edu.ph` | `index.html` (JSON-LD, quick facts, contact, form success), `js/main.js` (`EMAIL`), `resume.html` |
+| Email | `chingruselljay@gmail.com` | `index.html` (JSON-LD, quick facts, contact, form success), `js/main.js` (`EMAIL`), `resume.html` |
 | Address | Kalugmanan, Manolo Fortich, Bukidnon | Quick facts, contact, résumé |
 | LinkedIn | `https://www.linkedin.com/in/rusell-jay-ching-643b00456` | Hero and contact social buttons, JSON-LD `sameAs`, résumé header |
 | Photo | `assets/photo.jpg` | Hero polaroid and About quick-facts card (`index.html`), résumé header (`resume.html`), `assets/og-image.png` |
 
-- **Email in JavaScript** — `var EMAIL = '20201498@nbsc.edu.ph'` near the top of `js/main.js` is used by the contact form's `mailto:` link. If you change the email, update the visible links in `index.html` and `resume.html` too.
+- **Email in JavaScript** — `var EMAIL = 'chingruselljay@gmail.com'` near the top of `js/main.js` is used by the contact form's `mailto:` link. If you change the email, update the visible links in `index.html` and `resume.html` too.
 - **Social links** — the hero and contact "Quick links" rows show LinkedIn, email and résumé buttons (the LinkedIn icon is `#i-linkedin` in `index.html`'s SVG sprite; its URL also appears in the JSON-LD `sameAs` field and the résumé header). No GitHub URL was provided, so there is no GitHub button yet; to add one, re-add an `#i-github` symbol to the sprite and copy the LinkedIn button markup pointing at your GitHub profile.
 - **Projects** — only one real project is listed: this portfolio. When you complete another project, add an `<article class="project-card">` inside `#work .projects-grid--single` in `index.html` (and remove the `projects-grid--single` class so cards sit in two columns).
 - **Education / experience** — all entries come from Rusell's CV and real practice. Update them as new milestones happen.

@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var EMAIL = '20201498@nbsc.edu.ph';
+  var EMAIL = 'chingruselljay@gmail.com';
   var root = document.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
