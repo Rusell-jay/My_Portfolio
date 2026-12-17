@@ -6,7 +6,7 @@
    1. Design tokens
    2. Reset & base
    3. Helpers (container, icons, buttons, tags)
-   4. Hover-expanding sidebar
+   4. Expandable sidebar
    5. Hero & portrait
    6. Sections & shared headings
    7. About
@@ -190,7 +190,7 @@ strong { color: var(--heading); font-weight: 700; }
   line-height: 1.4;
 }
 
-/* ---------- 4. Hover-expanding sidebar ---------- */
+/* ---------- 4. Expandable sidebar ---------- */
 .sidebar-scrim {
   position: fixed;
   inset: 0;
@@ -244,7 +244,6 @@ strong { color: var(--heading); font-weight: 700; }
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 .side-row:hover { background: var(--accent-soft); color: var(--accent); }
-.side-row.is-active { background: var(--accent-soft); color: var(--accent); border-color: var(--line); }
 .side-row > .icon,
 .side-row > .side-brand-mark { width: 20px; height: 20px; flex: none; }
 
@@ -281,24 +280,6 @@ strong { color: var(--heading); font-weight: 700; }
 }
 .side-brand-name span { color: var(--accent); }
 
-.side-section-label {
-  margin: 14px 16px 4px;
-  max-width: 0;
-  overflow: hidden;
-  opacity: 0;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--faint);
-  white-space: nowrap;
-  transition: opacity 0.2s ease, max-width 0.25s ease;
-}
-.side-nav:hover .side-section-label,
-.side-nav:focus-within .side-section-label,
-.side-nav.is-open .side-section-label { max-width: 160px; opacity: 1; }
-
-.side-nav-list { display: flex; flex-direction: column; gap: 4px; }
 .side-bottom { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); }
 
 .side-toggle .icon-close { display: none; }
@@ -316,6 +297,40 @@ strong { color: var(--heading); font-weight: 700; }
   .side-row { padding-inline: 12px; gap: 12px; }
   .side-brand-name { font-size: 1rem; }
 }
+
+.menu-panel {
+  display: none;
+  position: fixed;
+  top: 104px;
+  left: calc(var(--sidebar-w) + 8px);
+  z-index: 65;
+  width: min(240px, calc(100vw - var(--sidebar-w) - 24px));
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px var(--shadow);
+}
+.menu-panel.is-visible { display: flex; flex-direction: column; gap: 4px; }
+.menu-panel a,
+.menu-panel button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: left;
+  color: var(--muted);
+}
+.menu-panel a:hover,
+.menu-panel button:hover { background: var(--accent-soft); color: var(--accent); }
+.menu-panel .icon { width: 18px; height: 18px; flex: none; }
 
 /* ---------- 5. Hero & portrait ---------- */
 .hero { padding: clamp(56px, 8vw, 88px) 0 clamp(56px, 7vw, 80px); border-bottom: 1px solid var(--line); }
@@ -785,14 +800,13 @@ a.contact-value:hover { color: var(--accent); text-decoration: underline; text-u
   border-top: 1px solid var(--line);
 }
 .footer-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: start;
   gap: 24px 40px;
 }
-.footer-brand p { max-width: 360px; margin-top: 10px; font-size: 0.92rem; color: var(--muted); }
-.footer-nav { display: flex; flex-wrap: wrap; gap: 10px 20px; padding-top: 8px; }
+.footer-brand { min-width: 0; }
+.footer-nav { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 10px 20px; padding-top: 4px; }
 .footer-nav a {
   font-size: 0.82rem;
   font-weight: 600;
@@ -813,14 +827,16 @@ a.contact-value:hover { color: var(--accent); text-decoration: underline; text-u
   font-size: 0.84rem;
   color: var(--muted);
 }
-.footer-note { font-size: 0.84rem; color: var(--muted); }
+.footer-bottom p { margin: 0; }
 
-.footer-brand .brand { display: inline-flex; align-items: center; gap: 10px; }
-.footer-brand .brand-mark { width: 32px; height: 32px; }
+.footer-brand .brand { display: inline-flex; align-items: center; gap: 10px; flex-wrap: nowrap; }
+.footer-brand .brand-mark { width: 32px; height: 32px; flex: none; }
 .footer-brand .brand-name {
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
   color: var(--heading);
 }
 .footer-brand .brand-name span { color: var(--accent); }
@@ -839,6 +855,8 @@ a.contact-value:hover { color: var(--accent); text-decoration: underline; text-u
   .skills-grid,
   .projects-grid,
   .education-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 20px; }
+  .footer-nav { padding-top: 0; }
 }
 
 @media (max-width: 560px) {

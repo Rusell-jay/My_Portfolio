@@ -66,7 +66,8 @@
   <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <symbol id="i-logo" viewBox="0 0 64 64">
       <circle cx="32" cy="32" r="28.5" fill="#1f4e79" stroke="#14243b" stroke-width="2"/>
-      <text x="32" y="44" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="34" font-weight="700" fill="#ffffff">R</text>
+      <path d="M14 25a4 4 0 0 1 4-4h9l4 4h15a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M14 31h36" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
     </symbol>
     <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
@@ -100,54 +101,18 @@
   <button class="sidebar-scrim" id="sidebarScrim" type="button" aria-label="Close navigation" tabindex="-1"></button>
 
   <aside class="side-nav" id="siteSidebar">
-    <a class="side-row side-brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
+    <a class="side-row side-brand" href="#home" aria-label="MY PORFOLIO — back to top">
       <svg class="side-brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
-      <span class="side-label side-brand-name">Rusell <span>Ching</span></span>
+      <span class="side-label side-brand-name">MY <span>PORFOLIO</span></span>
     </a>
 
-    <button class="side-row side-toggle" id="menuToggle" type="button" aria-label="Expand navigation" aria-expanded="false" aria-controls="siteSidebar">
+    <button class="side-row side-toggle" id="menuToggle" type="button" aria-label="Expand navigation" aria-expanded="false" aria-controls="siteSidebar menuPanel">
       <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
       <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
       <span class="side-label">Menu</span>
     </button>
 
-    <p class="side-section-label">Navigate</p>
-    <nav class="side-nav-list" id="sideNavList" aria-label="Primary">
-      <a class="side-row is-active" href="#home">
-        <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>
-        <span class="side-label">Home</span>
-      </a>
-      <a class="side-row" href="#about">
-        <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
-        <span class="side-label">About</span>
-      </a>
-      <a class="side-row" href="#skills">
-        <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
-        <span class="side-label">Skills</span>
-      </a>
-      <a class="side-row" href="#work">
-        <svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>
-        <span class="side-label">Work</span>
-      </a>
-      <a class="side-row" href="#experience">
-        <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-        <span class="side-label">Experience</span>
-      </a>
-      <a class="side-row" href="#education">
-        <svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>
-        <span class="side-label">Education</span>
-      </a>
-      <a class="side-row" href="#contact">
-        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-        <span class="side-label">Contact</span>
-      </a>
-    </nav>
-
     <div class="side-bottom">
-      <a class="side-row" href="resume.html" target="_blank" rel="noopener" aria-label="Résumé (opens in a new tab)" title="Résumé">
-        <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>
-        <span class="side-label">Résumé</span>
-      </a>
       <button class="side-row theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">
         <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
@@ -155,6 +120,18 @@
       </button>
     </div>
   </aside>
+
+  <!-- ============ CLICK-OPEN MENU ============ -->
+  <div class="menu-panel" id="menuPanel" aria-label="Navigation">
+    <a href="#home"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#about"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>About</span></a>
+    <a href="#skills"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span>Skills</span></a>
+    <a href="#work"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><span>Work</span></a>
+    <a href="#experience"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Experience</span></a>
+    <a href="#education"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg><span>Education</span></a>
+    <a href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Contact</span></a>
+    <a href="resume.html" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span>Résumé</span></a>
+  </div>
 
   <main id="main">
 
@@ -529,11 +506,10 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <a class="brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
+          <a class="brand" href="#home" aria-label="MY PORFOLIO — back to top">
             <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
-            <span class="brand-name">Rusell <span>Ching</span></span>
+            <span class="brand-name">MY <span>PORFOLIO</span></span>
           </a>
-          <p>BS Information Technology student at Northern Bukidnon State College — networking-focused, curious and always learning.</p>
         </div>
 
         <nav class="footer-nav" aria-label="Footer">
@@ -550,8 +526,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© <span id="year">2026</span> Rusell Jay L. Ching. All rights reserved.</p>
-        <p class="footer-note">Built with HTML, CSS and JavaScript.</p>
+        <p>© <span id="year">2026</span> MY PORFOLIO. All rights reserved.</p>
       </div>
     </div>
   </footer>
