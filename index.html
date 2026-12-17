@@ -68,6 +68,11 @@
       <circle cx="32" cy="32" r="28.5" fill="#1f4e79" stroke="#14243b" stroke-width="2"/>
       <text x="32" y="44" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="34" font-weight="700" fill="#ffffff">R</text>
     </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M3 12h18"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
     <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
     <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
@@ -91,46 +96,65 @@
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
-        <span class="brand-name">Rusell <span>Ching</span></span>
+  <!-- ============ HOVER-EXPANDING SIDEBAR ============ -->
+  <button class="sidebar-scrim" id="sidebarScrim" type="button" aria-label="Close navigation" tabindex="-1"></button>
+
+  <aside class="side-nav" id="siteSidebar">
+    <a class="side-row side-brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
+      <svg class="side-brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="side-label side-brand-name">Rusell <span>Ching</span></span>
+    </a>
+
+    <button class="side-row side-toggle" id="menuToggle" type="button" aria-label="Expand navigation" aria-expanded="false" aria-controls="siteSidebar">
+      <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+      <span class="side-label">Menu</span>
+    </button>
+
+    <p class="side-section-label">Navigate</p>
+    <nav class="side-nav-list" id="sideNavList" aria-label="Primary">
+      <a class="side-row is-active" href="#home">
+        <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>
+        <span class="side-label">Home</span>
       </a>
+      <a class="side-row" href="#about">
+        <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+        <span class="side-label">About</span>
+      </a>
+      <a class="side-row" href="#skills">
+        <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
+        <span class="side-label">Skills</span>
+      </a>
+      <a class="side-row" href="#work">
+        <svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>
+        <span class="side-label">Work</span>
+      </a>
+      <a class="side-row" href="#experience">
+        <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+        <span class="side-label">Experience</span>
+      </a>
+      <a class="side-row" href="#education">
+        <svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>
+        <span class="side-label">Education</span>
+      </a>
+      <a class="side-row" href="#contact">
+        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+        <span class="side-label">Contact</span>
+      </a>
+    </nav>
 
-      <nav class="primary-nav" aria-label="Primary">
-        <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#skills">Skills</a>
-        <a class="nav-link" href="#work">Work</a>
-        <a class="nav-link" href="#experience">Experience</a>
-        <a class="nav-link" href="#education">Education</a>
-        <a class="nav-link" href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">
-          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
-          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
-        </button>
-        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
-          <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
-        </button>
-      </div>
+    <div class="side-bottom">
+      <a class="side-row" href="resume.html" target="_blank" rel="noopener" aria-label="Résumé (opens in a new tab)" title="Résumé">
+        <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>
+        <span class="side-label">Résumé</span>
+      </a>
+      <button class="side-row theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <span class="side-label">Theme</span>
+      </button>
     </div>
-
-    <div class="mobile-menu" id="mobileMenu" hidden>
-      <nav class="container mobile-nav" aria-label="Mobile">
-        <a class="mobile-link" href="#about"><span>01</span>About</a>
-        <a class="mobile-link" href="#skills"><span>02</span>Skills</a>
-        <a class="mobile-link" href="#work"><span>03</span>Work</a>
-        <a class="mobile-link" href="#experience"><span>04</span>Experience</a>
-        <a class="mobile-link" href="#education"><span>05</span>Education</a>
-        <a class="mobile-link" href="#contact"><span>06</span>Contact</a>
-      </nav>
-    </div>
-  </header>
+  </aside>
 
   <main id="main">
 

@@ -1,6 +1,6 @@
 /* ==========================================================================
    Rusell Jay L. Ching — portfolio interactions
-   Theme toggle, mobile menu, contact form and footer year.
+   Theme toggle, hover-expanding sidebar, contact form and footer year.
    ========================================================================== */
 (function () {
   'use strict';
@@ -36,46 +36,70 @@
     });
   }
 
-  /* ---------- Mobile menu ---------- */
+  /* ---------- Hover-expanding sidebar ---------- */
+  var sidebar = $('#siteSidebar');
   var menuToggle = $('#menuToggle');
-  var mobileMenu = $('#mobileMenu');
+  var sidebarScrim = $('#sidebarScrim');
 
-  if (menuToggle && mobileMenu) {
-    var menuOpen = false;
-
-    var setMenu = function (open, returnFocus) {
-      menuOpen = open;
-      mobileMenu.hidden = !open;
+  if (sidebar && menuToggle) {
+    var setSidebarOpen = function (open, returnFocus) {
+      sidebar.classList.toggle('is-open', open);
+      document.body.classList.toggle('sidebar-open', open);
       menuToggle.setAttribute('aria-expanded', String(open));
-      menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      if (open) {
-        var firstLink = $('.mobile-link', mobileMenu);
-        if (firstLink) firstLink.focus({ preventScroll: true });
-      } else if (returnFocus) {
+      menuToggle.setAttribute('aria-label', open ? 'Collapse navigation' : 'Expand navigation');
+      if (returnFocus) {
         menuToggle.focus({ preventScroll: true });
+      } else if (!open && sidebar.contains(document.activeElement)) {
+        document.activeElement.blur();
       }
     };
 
-    menuToggle.addEventListener('click', function () { setMenu(!menuOpen); });
+    menuToggle.addEventListener('click', function () {
+      setSidebarOpen(!sidebar.classList.contains('is-open'));
+    });
 
-    mobileMenu.addEventListener('click', function (event) {
-      if (event.target.closest('a')) setMenu(false);
+    if (sidebarScrim) {
+      sidebarScrim.addEventListener('click', function () { setSidebarOpen(false); });
+    }
+
+    sidebar.addEventListener('click', function (event) {
+      if (event.target.closest('a')) setSidebarOpen(false);
     });
 
     document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && menuOpen) setMenu(false, true);
+      if (event.key === 'Escape' && sidebar.classList.contains('is-open')) setSidebarOpen(false, true);
     });
 
     document.addEventListener('click', function (event) {
-      if (menuOpen && !mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) {
-        setMenu(false);
+      if (sidebar.classList.contains('is-open') && !sidebar.contains(event.target) && !menuToggle.contains(event.target)) {
+        setSidebarOpen(false);
       }
     });
 
-    var desktopQuery = window.matchMedia('(min-width: 881px)');
-    var onBreakpoint = function (event) { if (event.matches && menuOpen) setMenu(false); };
-    if (desktopQuery.addEventListener) desktopQuery.addEventListener('change', onBreakpoint);
-    else if (desktopQuery.addListener) desktopQuery.addListener(onBreakpoint);
+    var largeQuery = window.matchMedia('(min-width: 881px)');
+    var onBreakpoint = function (event) { if (event.matches) setSidebarOpen(false); };
+    if (largeQuery.addEventListener) largeQuery.addEventListener('change', onBreakpoint);
+    else if (largeQuery.addListener) largeQuery.addListener(onBreakpoint);
+  }
+
+  /* ---------- Active sidebar link ---------- */
+  var sideLinks = sidebar ? Array.prototype.slice.call(sidebar.querySelectorAll('.side-nav-list .side-row')) : [];
+  var sections = sideLinks.map(function (link) { return $(link.getAttribute('href')); }).filter(Boolean);
+
+  var setActiveLink = function (id) {
+    sideLinks.forEach(function (link) {
+      link.classList.toggle('is-active', link.getAttribute('href') === '#' + id);
+    });
+  };
+
+  if (sections.length && 'IntersectionObserver' in window) {
+    var sectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) setActiveLink(entry.target.id);
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+
+    sections.forEach(function (section) { sectionObserver.observe(section); });
   }
 
   /* ---------- Footer year ---------- */

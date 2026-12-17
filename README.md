@@ -10,8 +10,9 @@ A clean, formal personal portfolio for **Rusell Jay L. Ching**, a BS Information
 
 - **One clear page** — hero, about, skills (networking first), selected work, experience & learning, education, contact and footer.
 - **Formal look** — neutral surfaces, thin borders, serif headings and a restrained portrait card (Source Serif 4 and Inter).
+- **Hover-expanding sidebar** — a fixed icon rail on the left that reveals labels on hover or keyboard focus; tap the menu button to expand it on touch screens.
 - **Light & dark themes** — light by default, with a dark mode; remembers manual choices in `localStorage` (`rc-theme`), and keeps the browser `theme-color` in sync.
-- **Simple interactions** — a theme toggle, a mobile dropdown menu and a contact form, all in one small JavaScript file.
+- **Simple interactions** — a theme toggle, the expanding sidebar, active-section highlighting and a contact form, all in one small JavaScript file.
 - **Project highlights** — the project card has a native `<details>` toggle. No modal or filter code to maintain.
 - **Contact form** — validates name, email and message client-side, then opens the visitor's email app with a pre-filled message. It never fakes a "sent" state because there is no backend.
 - **Downloadable CV** — `resume.html` is a standalone curriculum vitae with A4, US Letter and Legal size choices, plus PDF (print dialog) and Word-compatible `.doc` downloads.
@@ -124,6 +125,7 @@ All colors, radii, shadows and fonts are CSS custom properties at the top of `cs
 
 - `:root, [data-theme="light"] { … }` — light theme (default)
 - `[data-theme="dark"] { … }` — dark theme
+- `--sidebar-w` / `--sidebar-open-w` — collapsed and expanded sidebar widths
 
 The layout is intentionally restrained: neutral surfaces, fine `--line` borders, small radii and subtle shadows. Change `--accent`, `--bg`, `--surface`, `--heading`, `--text`, etc., and the whole site follows. If you change `--bg`, also update the matching values in `index.html` (`<meta name="theme-color" content="#f7f8fa">`) and in `js/main.js` (`THEME_COLORS`), which keep the browser toolbar and inline theme script in sync. The inline script in `index.html` and `js/main.js` both use the `rc-theme` storage key. `resume.html` keeps its own small set of matching colors at the top of its `<style>` block.
 
