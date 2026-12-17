@@ -364,7 +364,7 @@ strong { color: var(--heading); font-weight: 700; }
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 4px 10px;
+  gap: 4px 12px;
   margin-bottom: 14px;
   font-size: 0.92rem;
   font-weight: 700;
