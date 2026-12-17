@@ -1,6 +1,6 @@
 /* ==========================================================================
    Rusell Jay L. Ching — portfolio interactions
-   Theme toggle, mobile menu, contact form and footer year. That's it.
+   Theme toggle, mobile menu, contact form and footer year.
    ========================================================================== */
 (function () {
   'use strict';
@@ -12,7 +12,7 @@
   var $ = function (selector, context) { return (context || document).querySelector(selector); };
 
   /* ---------- Theme toggle ---------- */
-  var THEME_COLORS = { light: '#f7f1e5', dark: '#1d1914' };
+  var THEME_COLORS = { light: '#f7f8fa', dark: '#0f172a' };
   var themeToggle = $('#themeToggle');
   var metaTheme = $('#metaThemeColor');
 

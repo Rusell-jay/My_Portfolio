@@ -1,6 +1,6 @@
 # Rusell Jay L. Ching — Personal Portfolio
 
-A simple, hand-made personal portfolio for **Rusell Jay L. Ching**, a BS Information Technology student at Northern Bukidnon State College with a growing focus on **networking**. Built with plain **HTML, CSS and JavaScript** — no frameworks, no build step, no dependencies. Open `index.html` and it works; push the folder to GitHub Pages, Netlify or any static host and it's live.
+A clean, formal personal portfolio for **Rusell Jay L. Ching**, a BS Information Technology student at Northern Bukidnon State College with a growing focus on **networking**. Built with plain **HTML, CSS and JavaScript** — no frameworks, no build step, no dependencies. Open `index.html` and it works; push the folder to GitHub Pages, Netlify or any static host and it's live.
 
 ![Portfolio social preview](assets/og-image.png)
 
@@ -9,12 +9,12 @@ A simple, hand-made personal portfolio for **Rusell Jay L. Ching**, a BS Informa
 ## What's inside
 
 - **One clear page** — hero, about, skills (networking first), selected work, experience & learning, education, contact and footer.
-- **Hand-made look** — warm paper with a subtle grain, ink borders, wobbly card corners, offset print shadows, a taped polaroid photo, a hand-drawn underline and small handwritten notes (Fraunces, Karla and Caveat).
-- **Paper & ink themes** — warm paper by default, with a dark ink mode; remembers manual choices in `localStorage` (`rc-theme`), and keeps the browser `theme-color` in sync.
+- **Formal look** — neutral surfaces, thin borders, serif headings and a restrained portrait card (Source Serif 4 and Inter).
+- **Light & dark themes** — light by default, with a dark mode; remembers manual choices in `localStorage` (`rc-theme`), and keeps the browser `theme-color` in sync.
 - **Simple interactions** — a theme toggle, a mobile dropdown menu and a contact form, all in one small JavaScript file.
 - **Project highlights** — the project card has a native `<details>` toggle. No modal or filter code to maintain.
 - **Contact form** — validates name, email and message client-side, then opens the visitor's email app with a pre-filled message. It never fakes a "sent" state because there is no backend.
-- **Print-ready CV** — `resume.html` is a standalone, A4-formatted curriculum vitae that follows Rusell's CV (header, Personal Information, Educational Background), with a toolbar that lets visitors go back or save it as a PDF.
+- **Downloadable CV** — `resume.html` is a standalone curriculum vitae with A4, US Letter and Legal size choices, plus PDF (print dialog) and Word-compatible `.doc` downloads.
 - **Accessible & lightweight** — skip link, semantic landmarks, labelled form fields, visible focus states, keyboard-friendly menu, reduced-motion support, and zero external libraries. Content stays fully visible even before JavaScript runs.
 
 ---
@@ -122,12 +122,12 @@ Add or remove cards freely. `resume.html` is a CV snapshot (personal information
 
 All colors, radii, shadows and fonts are CSS custom properties at the top of `css/styles.css`:
 
-- `:root, [data-theme="light"] { … }` — warm paper theme (default)
-- `[data-theme="dark"] { … }` — dark ink theme
+- `:root, [data-theme="light"] { … }` — light theme (default)
+- `[data-theme="dark"] { … }` — dark theme
 
-The look is intentionally hand-made: paper grain, ink (`--ink`) borders, slightly irregular corners (`--wobble`), offset print shadows (`--shadow`), highlighter-marked tags (`--highlight`), wavy hover underlines and handwritten notes. Change `--accent`, `--bg`, `--surface`, `--heading`, `--ink`, etc., and the whole site follows. If you change `--bg`, also update the matching values in `index.html` (`<meta name="theme-color" content="#f7f1e5">`) and in `js/main.js` (`THEME_COLORS`), which keep the browser toolbar and inline theme script in sync. The inline script in `index.html` and `js/main.js` both use the `rc-theme` storage key. `resume.html` keeps its own small set of matching colors at the top of its `<style>` block.
+The layout is intentionally restrained: neutral surfaces, fine `--line` borders, small radii and subtle shadows. Change `--accent`, `--bg`, `--surface`, `--heading`, `--text`, etc., and the whole site follows. If you change `--bg`, also update the matching values in `index.html` (`<meta name="theme-color" content="#f7f8fa">`) and in `js/main.js` (`THEME_COLORS`), which keep the browser toolbar and inline theme script in sync. The inline script in `index.html` and `js/main.js` both use the `rc-theme` storage key. `resume.html` keeps its own small set of matching colors at the top of its `<style>` block.
 
-Fonts load from Google Fonts in the `<head>` of `index.html` and `resume.html`: **Fraunces** (serif headings and italic accent words), **Karla** (body) and **Caveat** (handwritten labels, dates, captions and notes). Without a network connection they fall back to system fonts.
+Fonts load from Google Fonts in the `<head>` of `index.html` and `resume.html`: **Source Serif 4** (serif headings) and **Inter** (body). Without a network connection they fall back to system fonts.
 
 ### Contact form
 
