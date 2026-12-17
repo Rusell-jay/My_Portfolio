@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rusell Jay L. Ching — BS Information Technology Student</title>
+  <meta name="description" content="Portfolio of Rusell Jay L. Ching — a BS Information Technology student at Northern Bukidnon State College with a growing focus on networking.">
+  <meta name="author" content="Rusell Jay L. Ching">
+  <meta name="theme-color" content="#060a0f" id="metaThemeColor">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rusell Jay L. Ching — BS Information Technology Student">
+  <meta property="og:description" content="BSIT student at Northern Bukidnon State College with a growing focus on networking. Explore my background, skills and work.">
+  <meta property="og:site_name" content="Rusell Jay L. Ching">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rusell Jay L. Ching — BS Information Technology student with a focus on networking.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rusell Jay L. Ching — BS Information Technology Student">
+  <meta name="twitter:description" content="BSIT student at Northern Bukidnon State College — networking-focused, curious, and learning to build for the web.">
+  <meta name="twitter:image" content="assets/og-image.png">
+  <meta name="twitter:image:alt" content="Rusell Jay L. Ching — BS Information Technology student with a focus on networking.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var saved = localStorage.getItem('rc-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        root.setAttribute('data-theme', theme);
+      } catch (e) { /* keep the default theme */ }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rusell Jay L. Ching",
+    "jobTitle": "BS Information Technology Student",
+    "description": "BS Information Technology student at Northern Bukidnon State College with a growing focus on networking.",
+    "email": "mailto:20201498@nbsc.edu.ph",
+    "sameAs": ["https://www.linkedin.com/in/rusell-jay-ching-643b00456"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Manolo Fortich",
+      "addressRegion": "Bukidnon",
+      "addressCountry": "PH"
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Northern Bukidnon State College"
+    },
+    "knowsAbout": ["Computer Networking", "TCP/IP", "IP Addressing", "Subnetting", "Routing and Switching", "Network Troubleshooting", "Information Technology", "HTML", "CSS", "JavaScript"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ SVG ICON SPRITE ============ -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#5eead4"/>
+        <stop offset=".55" stop-color="#2dd4bf"/>
+        <stop offset="1" stop-color="#38bdf8"/>
+      </linearGradient>
+    </defs>
+    <symbol id="i-logo" viewBox="0 0 64 64">
+      <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#brandGrad)"/>
+      <text x="32" y="46" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="700" fill="#04211d">R</text>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5.1"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9.5 10-5 10 5-10 5-10-5Z"/><path d="M6 11.8V16c1.6 1.5 3.7 2.3 6 2.3s4.4-.8 6-2.3v-4.2M22 9.5V15"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-name">rusell<span>.ching</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav class="container mobile-nav" aria-label="Mobile">
+        <a class="mobile-link" href="#about"><span>01</span>About</a>
+        <a class="mobile-link" href="#skills"><span>02</span>Skills</a>
+        <a class="mobile-link" href="#work"><span>03</span>Work</a>
+        <a class="mobile-link" href="#experience"><span>04</span>Experience</a>
+        <a class="mobile-link" href="#education"><span>05</span>Education</a>
+        <a class="mobile-link" href="#contact"><span>06</span>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="container">
+        <p class="hero-eyebrow">BS Information Technology Student</p>
+        <h1 class="hero-title" id="heroTitle">Hi, I'm Rusell.<br>Learning how systems <em class="serif">connect.</em></h1>
+        <p class="hero-lead">I'm Rusell Jay L. Ching, a BS Information Technology student at Northern Bukidnon State College with a growing focus on networking. I enjoy learning how devices communicate, setting up and troubleshooting networks, and building simple, accessible web pages like this one.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">View my work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+          <a class="btn btn-ghost" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="status-pill"><i aria-hidden="true"></i> Open to internships &amp; learning opportunities</span>
+          <div class="social-links" aria-label="Profiles and contact">
+            <a class="social-btn" href="https://www.linkedin.com/in/rusell-jay-ching-643b00456" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+            <a class="social-btn" href="mailto:20201498@nbsc.edu.ph" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+            <a class="social-btn" href="resume.html" target="_blank" rel="noopener" aria-label="Résumé (opens in a new tab)" title="Résumé"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>01</span> About</p>
+          <h2 class="section-title" id="aboutTitle">A student at heart,<br>a learner by <em class="serif">design.</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="about-lead">I'm a BS Information Technology student with a growing focus on networking — and a habit of asking how things work and why.</p>
+            <p>I'm <strong>Rusell Jay L. Ching</strong>, a BS Information Technology student at Northern Bukidnon State College in Manolo Fortich, Bukidnon. My main interest is <strong>networking</strong> — how devices talk to each other, how networks are designed, and how to keep them running reliably. I'm at the start of my journey, and I'm making the most of it.</p>
+            <p>Beyond networking, I'm learning web basics by building simple, accessible pages like this one. I enjoy hands-on practice, paying attention to the small details, and improving a little every day.</p>
+          </div>
+
+          <aside class="facts-card" aria-label="Quick facts">
+            <div class="profile-head">
+              <img class="profile-photo" src="assets/photo.jpg" alt="Portrait of Rusell Jay L. Ching" width="68" height="68">
+              <div>
+                <strong>Rusell Jay L. Ching</strong>
+                <span>BS Information Technology Student</span>
+              </div>
+            </div>
+            <h3>Quick facts</h3>
+            <ul class="facts-list">
+              <li>
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <div>
+                  <span class="fact-label">Based in</span>
+                  <span class="fact-value">Kalugmanan, Manolo Fortich, Bukidnon</span>
+                </div>
+              </li>
+              <li>
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <div>
+                  <span class="fact-label">Email</span>
+                  <a class="fact-value fact-link" href="mailto:20201498@nbsc.edu.ph">20201498@nbsc.edu.ph</a>
+                </div>
+              </li>
+              <li>
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span>
+                <div>
+                  <span class="fact-label">Focus</span>
+                  <span class="fact-value">Networking</span>
+                </div>
+              </li>
+              <li>
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+                <div>
+                  <span class="fact-label">School</span>
+                  <span class="fact-value">Northern Bukidnon State College</span>
+                </div>
+              </li>
+              <li>
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>
+                <div>
+                  <span class="fact-label">Status</span>
+                  <span class="fact-value fact-value--ok"><i aria-hidden="true"></i> Open to internships</span>
+                </div>
+              </li>
+            </ul>
+            <a class="btn btn-ghost btn-full" href="resume.html" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> View résumé</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>02</span> Skills</p>
+          <h2 class="section-title" id="skillsTitle">Networking first, <em class="serif">always learning.</em></h2>
+          <p class="section-lead">My strongest area is computer networking. I'm also building a practical foundation in IT support and learning web basics one step at a time.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group">
+            <h3>Networking</h3>
+            <p>My main focus — the core ideas behind how devices find each other and move data from one point to another.</p>
+            <ul class="tag-list" aria-label="Networking skills">
+              <li>TCP/IP</li><li>OSI Model</li><li>IP Addressing</li><li>Subnetting</li><li>Routing &amp; Switching</li><li>Ethernet</li><li>LAN / Wi-Fi</li><li>Network Troubleshooting</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Network setup &amp; support</h3>
+            <p>Hands-on practice building small networks, connecting devices and fixing connectivity problems.</p>
+            <ul class="tag-list" aria-label="Network setup and support skills">
+              <li>UTP Cabling</li><li>Routers</li><li>Switches</li><li>Wi-Fi Setup</li><li>Ping &amp; Traceroute</li><li>Connectivity Diagnostics</li><li>Documentation</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>IT &amp; systems basics</h3>
+            <p>The practical foundation networks depend on — hardware, operating systems and everyday tech support.</p>
+            <ul class="tag-list" aria-label="IT and systems skills">
+              <li>Windows</li><li>Hardware Basics</li><li>OS Installation</li><li>File Management</li><li>Basic Tech Support</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Web basics</h3>
+            <p>A growing secondary skill — learning to build clean, responsive pages like this portfolio from scratch.</p>
+            <ul class="tag-list" aria-label="Web basics skills">
+              <li>HTML5</li><li>CSS3</li><li>Basic JavaScript</li><li>Responsive Design</li><li>Accessibility</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work" aria-labelledby="workTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>03</span> Work</p>
+          <h2 class="section-title" id="workTitle">Selected <em class="serif">work.</em></h2>
+          <p class="section-lead">I'm early in my journey, so my project shelf is short and honest. This portfolio is the first entry — more are on the way as I learn.</p>
+        </div>
+
+        <div class="projects-grid projects-grid--single">
+          <article class="project-card">
+            <p class="project-meta"><span class="project-cat">Personal Site</span><span aria-hidden="true">·</span><span>2026</span></p>
+            <h3>Personal Portfolio — This Website</h3>
+            <p class="project-desc">The site you're looking at: a simple, responsive personal portfolio with dark and light themes, a mobile menu and a contact form — built from scratch while learning HTML, CSS and JavaScript.</p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+            </ul>
+            <details class="project-more">
+              <summary>Highlights</summary>
+              <ul>
+                <li>Lightweight, responsive layout that works from small phones to large desktops</li>
+                <li>Dark and light themes that remember the visitor's choice</li>
+                <li>Accessible markup with a keyboard-friendly menu and reduced-motion support</li>
+                <li>No frameworks and no build step — just a few small, readable files</li>
+              </ul>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section-alt" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>04</span> Experience</p>
+          <h2 class="section-title" id="experienceTitle">Experience &amp; <em class="serif">learning.</em></h2>
+          <p class="section-lead">I'm at the start of my professional journey. For now, my experience comes from coursework, hands-on practice and projects like this one.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-head">
+              <h3>BS Information Technology Student</h3>
+              <span class="job-date">2026 — Present</span>
+            </div>
+            <p class="job-org">Northern Bukidnon State College <span>· Manolo Fortich, Bukidnon</span></p>
+            <ul class="job-points">
+              <li>Studying computer networking fundamentals — IP addressing, subnetting, routing and switching.</li>
+              <li>Practicing network setup and troubleshooting through hands-on exercises and coursework.</li>
+              <li>Building communication, documentation and problem-solving skills along the way.</li>
+            </ul>
+            <ul class="tag-list" aria-label="Focus areas">
+              <li>Networking</li><li>TCP/IP</li><li>Subnetting</li><li>Routing &amp; Switching</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>Self-Directed IT &amp; Web Practice</h3>
+              <span class="job-date">2026 — Present</span>
+            </div>
+            <p class="job-org">Personal learning <span>· Home &amp; online</span></p>
+            <ul class="job-points">
+              <li>Designing and building this portfolio from scratch with HTML, CSS and JavaScript.</li>
+              <li>Exploring responsive layouts, accessibility and clean, simple interfaces.</li>
+              <li>Growing a habit of curiosity, patience and learning from feedback.</li>
+            </ul>
+            <ul class="tag-list" aria-label="Skills practiced">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Problem Solving</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" aria-labelledby="educationTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>05</span> Education</p>
+          <h2 class="section-title" id="educationTitle">The journey so <em class="serif">far.</em></h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card">
+            <p class="edu-date">A.Y. 2026 — Present</p>
+            <h3>BS Information Technology</h3>
+            <p class="edu-org">Northern Bukidnon State College</p>
+            <p class="edu-note">Kihare, Manolo Fortich, Bukidnon — building a foundation in networking, IT fundamentals and web basics.</p>
+          </article>
+
+          <article class="edu-card">
+            <p class="edu-date">S.Y. 2020 — 2021</p>
+            <h3>Manolo Fortich National High School</h3>
+            <p class="edu-org">Manolo Fortich, Bukidnon</p>
+            <p class="edu-note">Completed secondary education — where curiosity about technology started to grow.</p>
+          </article>
+
+          <article class="edu-card">
+            <p class="edu-date">S.Y. 2013 — 2014</p>
+            <h3>Kalugmanan Elementary School</h3>
+            <p class="edu-org">Kalugmanan, Manolo Fortich, Bukidnon</p>
+            <p class="edu-note">Completed elementary education — where the learning journey began.</p>
+          </article>
+
+          <article class="edu-card">
+            <p class="edu-date">Ongoing</p>
+            <h3>Continuous Learning</h3>
+            <p class="edu-org">Everywhere, every day</p>
+            <p class="edu-note">Going deeper into networking while exploring Linux, cloud basics, network security fundamentals and web development.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>06</span> Contact</p>
+          <h2 class="section-title" id="contactTitle">Let's <em class="serif">talk.</em></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-lead">Have a question, an internship opportunity, or just want to connect? I'd love to hear from you. Send a message with the form or email me directly — I usually reply within a couple of days.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a class="contact-value" href="mailto:20201498@nbsc.edu.ph">20201498@nbsc.edu.ph</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Kalugmanan, Manolo Fortich, Bukidnon, Philippines</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <span class="contact-label">Quick links</span>
+              <div class="social-links" aria-label="Profiles and contact">
+                <a class="social-btn" href="https://www.linkedin.com/in/rusell-jay-ching-643b00456" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+                <a class="social-btn" href="mailto:20201498@nbsc.edu.ph" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+                <a class="social-btn" href="resume.html" target="_blank" rel="noopener" aria-label="Résumé (opens in a new tab)" title="Résumé"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-name">Name</label>
+                  <input type="text" id="cf-name" name="name" placeholder="Juan Dela Cruz" autocomplete="name" required minlength="2" aria-describedby="cf-name-error">
+                  <span class="field-error" id="cf-name-error" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="cf-email">Email</label>
+                  <input type="email" id="cf-email" name="email" placeholder="you@email.com" autocomplete="email" required aria-describedby="cf-email-error">
+                  <span class="field-error" id="cf-email-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="label-row">
+                  <label for="cf-message">Message</label>
+                  <span class="char-count" aria-hidden="true"><span id="charCount">0</span> / 1000</span>
+                </div>
+                <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a little about your question, project or opportunity…" required minlength="10" maxlength="1000" aria-describedby="cf-message-error"></textarea>
+                <span class="field-error" id="cf-message-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-foot">
+                <p class="form-note">This opens your email app with the message pre-filled — nothing is sent until you press send there.</p>
+                <button class="btn btn-primary" id="submitBtn" type="submit">
+                  <span id="submitLabel">Send message</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+                </button>
+              </div>
+
+              <div class="form-success" id="formSuccess" role="status" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+                <div>
+                  <strong>Your message is ready to go!</strong>
+                  <p>Your email app should now be open with the message pre-filled. If nothing happened, email me directly at <a href="mailto:20201498@nbsc.edu.ph">20201498@nbsc.edu.ph</a>.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
+            <span class="brand-name">rusell<span>.ching</span></span>
+          </a>
+          <p>BS Information Technology student at Northern Bukidnon State College — networking-focused, curious and always learning.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+          <a href="resume.html" target="_blank" rel="noopener">Résumé ↗</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Rusell Jay L. Ching. All rights reserved.</p>
+        <p>Built from scratch with HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
