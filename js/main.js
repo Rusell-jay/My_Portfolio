@@ -12,7 +12,7 @@
   var $ = function (selector, context) { return (context || document).querySelector(selector); };
 
   /* ---------- Theme toggle ---------- */
-  var THEME_COLORS = { dark: '#060a0f', light: '#f6f8f7' };
+  var THEME_COLORS = { light: '#f7f1e5', dark: '#1d1914' };
   var themeToggle = $('#themeToggle');
   var metaTheme = $('#metaThemeColor');
 

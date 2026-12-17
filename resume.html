@@ -6,22 +6,25 @@
   <title>Curriculum Vitae — Rusell Jay L. Ching</title>
   <meta name="description" content="Curriculum vitae of Rusell Jay L. Ching — Kalugmanan, Manolo Fortich, Bukidnon.">
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f7f1e5">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink: #0f172a;
-      --body: #334155;
-      --muted: #64748b;
-      --accent: #0f766e;
-      --accent-soft: #e6f5f2;
-      --line: #e2e8f0;
-      --paper: #ffffff;
-      --backdrop: #e9eeec;
-      --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
-      --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+      --ink: #241b13;
+      --body: #45392c;
+      --muted: #6f6152;
+      --accent: #b54a2b;
+      --accent-soft: #f6e7db;
+      --line: #e3d7c3;
+      --paper: #fffdf7;
+      --backdrop: #ece2d0;
+      --edge: #2c2219;
+      --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-body: "Karla", "Segoe UI", system-ui, sans-serif;
+      --font-hand: "Caveat", "Segoe Script", cursive;
     }
     * { box-sizing: border-box; margin: 0; }
     html { -webkit-text-size-adjust: 100%; }
@@ -39,117 +42,125 @@
     .toolbar {
       position: fixed; inset: 0 0 auto 0; z-index: 10;
       display: flex; align-items: center; justify-content: space-between; gap: 16px;
-      padding: 14px clamp(16px, 4vw, 36px);
-      background: rgba(255, 255, 255, 0.88);
-      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+      padding: 12px clamp(16px, 4vw, 36px);
+      background: rgba(247, 241, 229, 0.95);
+      border-bottom: 1.5px solid var(--edge);
     }
     .toolbar a, .toolbar button {
       display: inline-flex; align-items: center; gap: 8px;
-      font-family: var(--font-display); font-weight: 600; font-size: 14px;
-      padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(15, 23, 42, 0.14);
-      background: #fff; color: var(--ink); cursor: pointer; white-space: nowrap;
-      transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+      font-family: var(--font-body); font-weight: 700; font-size: 14px;
+      padding: 8px 15px; border-radius: 11px 9px 12px 8px / 9px 12px 8px 11px;
+      border: 1.5px solid var(--edge);
+      background: var(--paper); color: var(--ink); cursor: pointer; white-space: nowrap;
+      box-shadow: 2px 2px 0 var(--edge);
+      transition: background-color 0.2s, color 0.2s, transform 0.15s, box-shadow 0.15s;
     }
-    .toolbar a:hover { border-color: var(--accent); color: var(--accent); }
-    .toolbar button { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .toolbar button:hover { background: #115e59; }
+    .toolbar a:hover { color: var(--accent); transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--edge); }
+    .toolbar button { background: var(--accent); color: #fff8ee; }
+    .toolbar button:hover { background: #96391e; transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--edge); }
     .toolbar svg { width: 16px; height: 16px; }
-    .toolbar-title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--muted); text-align: center; }
+    .toolbar-title { font-family: var(--font-display); font-weight: 600; font-size: 15px; color: var(--muted); text-align: center; }
 
     .sheet {
-      width: 100%; max-width: 860px; margin: 0 auto; padding: 50px 56px 46px;
-      background: var(--paper); border-radius: 6px;
-      box-shadow: 0 30px 60px -34px rgba(15, 23, 42, 0.3), 0 0 0 1px rgba(15, 23, 42, 0.05);
+      width: 100%; max-width: 840px; margin: 0 auto; padding: 44px 54px 42px;
+      background: var(--paper);
+      border: 1.5px solid var(--edge);
+      border-radius: 6px;
+      box-shadow: 9px 10px 0 rgba(44, 34, 25, 0.9);
     }
 
     .cv-kicker {
-      margin-bottom: 22px;
-      font-family: var(--font-display);
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
+      margin-bottom: 14px;
+      font-family: var(--font-hand);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1;
       text-align: center;
-      color: var(--ink);
+      color: var(--accent);
+      transform: rotate(-1.5deg);
     }
 
     .resume-head {
       display: flex; align-items: flex-start; justify-content: space-between; gap: 28px;
-      padding-bottom: 22px; border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px; border-bottom: 2px solid var(--ink);
     }
     .resume-name {
-      font-family: var(--font-display); font-size: 30px; line-height: 1.12;
-      letter-spacing: 0.01em; text-transform: uppercase; color: var(--ink); font-weight: 700;
+      font-family: var(--font-display); font-size: 34px; line-height: 1.1;
+      letter-spacing: -0.015em; color: var(--ink); font-weight: 700;
     }
-    .resume-lines { margin-top: 12px; display: grid; gap: 3px; font-size: 13.5px; color: var(--body); }
+    .resume-lines { margin-top: 10px; display: grid; gap: 3px; font-size: 13.5px; color: var(--body); }
     .resume-lines a { color: var(--body); font-weight: 500; transition: color 0.2s; overflow-wrap: anywhere; }
     .resume-lines a:hover { color: var(--accent); }
     .resume-photo {
-      flex: none; width: 122px; height: 152px; border-radius: 6px; overflow: hidden;
-      border: 1px solid var(--line); background: var(--accent-soft);
+      flex: none; width: 122px; height: 146px; border-radius: 4px; overflow: hidden;
+      border: 1.5px solid var(--edge); background: #fff;
+      box-shadow: 4px 4px 0 var(--edge);
+      transform: rotate(1.6deg);
     }
-    .resume-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 18%; }
+    .resume-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 15%; }
 
-    .rsection { margin-top: 28px; }
+    .rsection { margin-top: 26px; }
     .rsection-title {
-      display: flex; align-items: center; gap: 10px;
-      font-family: var(--font-display); font-size: 12px; font-weight: 700;
+      display: flex; align-items: center; gap: 12px;
+      font-family: var(--font-body); font-size: 12px; font-weight: 700;
       letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);
-      margin-bottom: 14px;
+      margin-bottom: 13px;
     }
-    .rsection-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    .rsection-title::after { content: ""; flex: 1; height: 0; border-top: 1.5px dashed var(--line); }
 
     .info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 40px; }
     .info-row { display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: baseline; font-size: 13.5px; line-height: 1.55; }
-    .info-row dt { font-weight: 600; color: var(--ink); }
+    .info-row dt { font-weight: 700; color: var(--ink); }
     .info-row dd { color: var(--body); }
 
     .edu-list { display: grid; gap: 16px; }
     .edu-item { display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: start; }
     .edu-level {
-      font-family: var(--font-display); font-size: 13px; font-weight: 700;
-      letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); line-height: 1.65;
+      font-family: var(--font-body); font-size: 12px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); line-height: 1.95;
     }
     .edu-detail { display: grid; gap: 1px; font-size: 13.5px; line-height: 1.55; color: var(--body); }
-    .edu-school { font-family: var(--font-display); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); line-height: 1.35; }
+    .edu-school { font-family: var(--font-display); font-size: 16px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); line-height: 1.35; }
     .edu-year { color: var(--muted); font-weight: 500; }
 
-    .resume-foot { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); }
-    .resume-foot a { color: var(--accent); font-weight: 600; }
+    .resume-foot { margin-top: 28px; padding-top: 14px; border-top: 1.5px dashed var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+    .resume-foot a { color: var(--accent); font-weight: 700; }
+
+    .resume-foot .hand { font-family: var(--font-hand); font-size: 1.25rem; font-weight: 600; color: var(--accent); line-height: 1; }
 
     @media (max-width: 700px) {
       body { padding: 84px 12px 36px; }
-      .sheet { padding: 30px 22px 28px; }
+      .sheet { padding: 28px 20px 26px; box-shadow: 6px 7px 0 rgba(44, 34, 25, 0.9); }
       .toolbar-title { display: none; }
-      .cv-kicker { font-size: 13px; margin-bottom: 16px; }
+      .cv-kicker { font-size: 1.4rem; margin-bottom: 12px; }
       .resume-head { flex-direction: column-reverse; gap: 16px; }
-      .resume-name { font-size: 24px; }
-      .resume-photo { width: 104px; height: 130px; }
+      .resume-name { font-size: 26px; }
+      .resume-photo { width: 102px; height: 124px; }
       .info-grid { grid-template-columns: 1fr; }
       .info-row, .edu-item { grid-template-columns: 96px 1fr; gap: 10px; }
     }
 
     @page { size: A4; margin: 14mm 15mm; }
     @media print {
-      body { background: #fff; padding: 0; font-size: 10pt; line-height: 1.5; color: #1e293b; }
+      body { background: #fff; padding: 0; font-size: 10pt; line-height: 1.5; color: #1e293b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .toolbar { display: none !important; }
-      .sheet { max-width: none; width: auto; padding: 0; margin: 0; border-radius: 0; box-shadow: none; }
-      .cv-kicker { font-size: 11pt; margin-bottom: 10pt; }
-      .resume-head { padding-bottom: 12pt; gap: 18pt; }
-      .resume-name { font-size: 21pt; }
+      .sheet { max-width: none; width: auto; padding: 0; margin: 0; border: 0; border-radius: 0; box-shadow: none; background: #fff; }
+      .cv-kicker { font-size: 14pt; margin-bottom: 8pt; transform: none; color: #9a3d22; }
+      .resume-head { padding-bottom: 12pt; gap: 18pt; border-bottom-width: 1.5pt; }
+      .resume-name { font-size: 22pt; }
       .resume-lines { margin-top: 6pt; font-size: 9.5pt; gap: 1pt; }
-      .resume-photo { width: 26mm; height: 32mm; border-radius: 2mm; }
+      .resume-photo { width: 25mm; height: 30mm; border-radius: 1.5mm; box-shadow: none; transform: none; }
       .rsection { margin-top: 16pt; }
-      .rsection-title { font-size: 8.5pt; margin-bottom: 8pt; }
+      .rsection-title { font-size: 8.5pt; margin-bottom: 8pt; color: #9a3d22; }
       .info-grid { gap: 3pt 24pt; }
       .info-row { grid-template-columns: 26mm 1fr; font-size: 9.5pt; gap: 8pt; }
       .edu-list { gap: 8pt; }
       .edu-item { grid-template-columns: 26mm 1fr; gap: 8pt; break-inside: avoid; }
-      .edu-level { font-size: 9pt; }
+      .edu-level { font-size: 8.5pt; color: #9a3d22; line-height: 1.7; }
       .edu-detail { font-size: 9.5pt; }
       .edu-school { font-size: 10.5pt; }
       .resume-foot { margin-top: 18pt; padding-top: 8pt; font-size: 8.5pt; }
+      .resume-foot .hand { font-size: 11pt; }
       a { color: inherit; }
     }
   </style>
@@ -228,7 +239,7 @@
     </section>
 
     <footer class="resume-foot">
-      <span>Portfolio · <a href="index.html">rusell.ching</a></span>
+      <span>Portfolio · <a href="index.html">Rusell Ching</a></span>
       <span>References available on request.</span>
     </footer>
   </main>

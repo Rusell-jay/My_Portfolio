@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rusell Jay L. Ching — BS Information Technology Student</title>
   <meta name="description" content="Portfolio of Rusell Jay L. Ching — a BS Information Technology student at Northern Bukidnon State College with a growing focus on networking.">
   <meta name="author" content="Rusell Jay L. Ching">
-  <meta name="theme-color" content="#060a0f" id="metaThemeColor">
+  <meta name="theme-color" content="#f7f1e5" id="metaThemeColor">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Rusell Jay L. Ching — BS Information Technology Student">
   <meta property="og:description" content="BSIT student at Northern Bukidnon State College with a growing focus on networking. Explore my background, skills and work.">
@@ -24,7 +24,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 
   <script>
@@ -32,9 +32,8 @@
       var root = document.documentElement;
       try {
         var saved = localStorage.getItem('rc-theme');
-        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-        root.setAttribute('data-theme', theme);
-      } catch (e) { /* keep the default theme */ }
+        if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+      } catch (e) { /* keep the default paper theme */ }
     })();
   </script>
 
@@ -65,16 +64,9 @@
 
   <!-- ============ SVG ICON SPRITE ============ -->
   <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#5eead4"/>
-        <stop offset=".55" stop-color="#2dd4bf"/>
-        <stop offset="1" stop-color="#38bdf8"/>
-      </linearGradient>
-    </defs>
     <symbol id="i-logo" viewBox="0 0 64 64">
-      <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#brandGrad)"/>
-      <text x="32" y="46" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="700" fill="#04211d">R</text>
+      <circle cx="32" cy="32" r="28.5" fill="#b54a2b" stroke="#2c2219" stroke-width="3"/>
+      <text x="32" y="44.5" text-anchor="middle" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#fff8ee">R</text>
     </symbol>
     <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
@@ -102,7 +94,7 @@
     <div class="container header-inner">
       <a class="brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
-        <span class="brand-name">rusell<span>.ching</span></span>
+        <span class="brand-name">Rusell <span>Ching</span></span>
       </a>
 
       <nav class="primary-nav" aria-label="Primary">
@@ -143,21 +135,37 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="home" aria-labelledby="heroTitle">
       <div class="container">
-        <p class="hero-eyebrow">BS Information Technology Student</p>
-        <h1 class="hero-title" id="heroTitle">Hi, I'm Rusell.<br>Learning how systems <em class="serif">connect.</em></h1>
-        <p class="hero-lead">I'm Rusell Jay L. Ching, a BS Information Technology student at Northern Bukidnon State College with a growing focus on networking. I enjoy learning how devices communicate, setting up and troubleshooting networks, and building simple, accessible web pages like this one.</p>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow"><span class="hand">Hello!</span> BS Information Technology Student</p>
+            <h1 class="hero-title" id="heroTitle">Hi, I'm Rusell.<br>Learning how systems <span class="scribble-word"><em class="serif">connect.</em><svg class="scribble" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M4 10.5C34 4.5 60 13 96 8.2c30-4 58-4.5 100-1.2"/><path d="M18 13.6c27-3.4 54 1 84-2.2" opacity=".45"/></svg></span></h1>
+            <p class="hero-lead">I'm Rusell Jay L. Ching, a BS Information Technology student at Northern Bukidnon State College with a growing focus on networking. I enjoy learning how devices communicate, setting up and troubleshooting networks, and building simple, accessible web pages like this one.</p>
 
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#work">View my work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
-          <a class="btn btn-ghost" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
-        </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">View my work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+              <a class="btn btn-ghost" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+            </div>
 
-        <div class="hero-meta">
-          <span class="status-pill"><i aria-hidden="true"></i> Open to internships &amp; learning opportunities</span>
-          <div class="social-links" aria-label="Profiles and contact">
-            <a class="social-btn" href="https://www.linkedin.com/in/rusell-jay-ching-643b00456" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
-            <a class="social-btn" href="mailto:20201498@nbsc.edu.ph" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
-            <a class="social-btn" href="resume.html" target="_blank" rel="noopener" aria-label="Résumé (opens in a new tab)" title="Résumé"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></a>
+            <div class="hero-meta">
+              <span class="status-pill"><i aria-hidden="true"></i> Open to internships &amp; learning opportunities</span>
+              <div class="social-links" aria-label="Profiles and contact">
+                <a class="social-btn" href="https://www.linkedin.com/in/rusell-jay-ching-643b00456" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+                <a class="social-btn" href="mailto:20201498@nbsc.edu.ph" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+                <a class="social-btn" href="resume.html" target="_blank" rel="noopener" aria-label="Résumé (opens in a new tab)" title="Résumé"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-photo">
+            <figure class="polaroid">
+              <span class="tape" aria-hidden="true"></span>
+              <img src="assets/photo.jpg" alt="Portrait of Rusell Jay L. Ching" width="320" height="320">
+              <figcaption>that's me!</figcaption>
+            </figure>
+            <svg class="doodle-star" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M24 5c1.8 8.6 4 12.2 8 15.6-4 3.2-6.2 6.8-8 15.4-1.8-8.6-4-12.2-8-15.4 4-3.4 6.2-7 8-15.6Z"/>
+              <path d="M38 29c.8 3.4 1.7 4.8 3.4 6.1-1.7 1.3-2.6 2.7-3.4 6-.8-3.3-1.7-4.7-3.4-6 1.7-1.3 2.6-2.7 3.4-6Z"/>
+            </svg>
           </div>
         </div>
       </div>
@@ -483,7 +491,7 @@
         <div class="footer-brand">
           <a class="brand" href="#home" aria-label="Rusell Jay L. Ching — back to top">
             <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
-            <span class="brand-name">rusell<span>.ching</span></span>
+            <span class="brand-name">Rusell <span>Ching</span></span>
           </a>
           <p>BS Information Technology student at Northern Bukidnon State College — networking-focused, curious and always learning.</p>
         </div>
@@ -501,7 +509,7 @@
 
       <div class="footer-bottom">
         <p>© <span id="year">2026</span> Rusell Jay L. Ching. All rights reserved.</p>
-        <p>Built from scratch with HTML, CSS &amp; JavaScript.</p>
+        <p class="footer-hand">Thanks for stopping by!</p>
       </div>
     </div>
   </footer>

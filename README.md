@@ -1,6 +1,6 @@
 # Rusell Jay L. Ching — Personal Portfolio
 
-A simple, clean personal portfolio for **Rusell Jay L. Ching**, a BS Information Technology student at Northern Bukidnon State College with a growing focus on **networking**. Built with plain **HTML, CSS and JavaScript** — no frameworks, no build step, no dependencies. Open `index.html` and it works; push the folder to GitHub Pages, Netlify or any static host and it's live.
+A simple, hand-made personal portfolio for **Rusell Jay L. Ching**, a BS Information Technology student at Northern Bukidnon State College with a growing focus on **networking**. Built with plain **HTML, CSS and JavaScript** — no frameworks, no build step, no dependencies. Open `index.html` and it works; push the folder to GitHub Pages, Netlify or any static host and it's live.
 
 ![Portfolio social preview](assets/og-image.png)
 
@@ -9,7 +9,8 @@ A simple, clean personal portfolio for **Rusell Jay L. Ching**, a BS Information
 ## What's inside
 
 - **One clear page** — hero, about, skills (networking first), selected work, experience & learning, education, contact and footer.
-- **Dark & light theme** — follows the visitor's system preference on first visit, remembers manual choices in `localStorage` (`rc-theme`), and keeps the browser `theme-color` in sync.
+- **Hand-made look** — warm paper with a subtle grain, ink borders, wobbly card corners, offset print shadows, a taped polaroid photo, a hand-drawn underline and small handwritten notes (Fraunces, Karla and Caveat).
+- **Paper & ink themes** — warm paper by default, with a dark ink mode; remembers manual choices in `localStorage` (`rc-theme`), and keeps the browser `theme-color` in sync.
 - **Simple interactions** — a theme toggle, a mobile dropdown menu and a contact form, all in one small JavaScript file.
 - **Project highlights** — the project card has a native `<details>` toggle. No modal or filter code to maintain.
 - **Contact form** — validates name, email and message client-side, then opens the visitor's email app with a pre-filled message. It never fakes a "sent" state because there is no backend.
@@ -46,7 +47,7 @@ porfolio/
 ├── js/
 │   └── main.js         # Theme toggle, mobile menu, contact form, footer year
 ├── assets/
-│   ├── favicon.svg     # Gradient "R" monogram
+│   ├── favicon.svg     # Stamped terracotta "R" monogram
 │   ├── photo.jpg       # Portrait photo used in the About card and résumé
 │   └── og-image.png    # 1200×630 social sharing card
 ├── server.js           # Optional local preview server (zero dependencies)
@@ -67,7 +68,7 @@ porfolio/
 | Email | `20201498@nbsc.edu.ph` | `index.html` (JSON-LD, quick facts, contact, form success), `js/main.js` (`EMAIL`), `resume.html` |
 | Address | Kalugmanan, Manolo Fortich, Bukidnon | Quick facts, contact, résumé |
 | LinkedIn | `https://www.linkedin.com/in/rusell-jay-ching-643b00456` | Hero and contact social buttons, JSON-LD `sameAs`, résumé header |
-| Photo | `assets/photo.jpg` | About quick-facts card (`index.html`) and résumé header (`resume.html`) |
+| Photo | `assets/photo.jpg` | Hero polaroid and About quick-facts card (`index.html`), résumé header (`resume.html`), `assets/og-image.png` |
 
 - **Email in JavaScript** — `var EMAIL = '20201498@nbsc.edu.ph'` near the top of `js/main.js` is used by the contact form's `mailto:` link. If you change the email, update the visible links in `index.html` and `resume.html` too.
 - **Social links** — the hero and contact "Quick links" rows show LinkedIn, email and résumé buttons (the LinkedIn icon is `#i-linkedin` in `index.html`'s SVG sprite; its URL also appears in the JSON-LD `sameAs` field and the résumé header). No GitHub URL was provided, so there is no GitHub button yet; to add one, re-add an `#i-github` symbol to the sprite and copy the LinkedIn button markup pointing at your GitHub profile.
@@ -119,14 +120,14 @@ Add or remove cards freely. `resume.html` is a CV snapshot (personal information
 
 ### Colors & typography
 
-All colors, radii and fonts are CSS custom properties at the top of `css/styles.css`:
+All colors, radii, shadows and fonts are CSS custom properties at the top of `css/styles.css`:
 
-- `:root, [data-theme="dark"] { … }` — dark theme (default)
-- `[data-theme="light"] { … }` — light theme
+- `:root, [data-theme="light"] { … }` — warm paper theme (default)
+- `[data-theme="dark"] { … }` — dark ink theme
 
-Change `--accent`, `--bg`, `--surface`, `--heading`, etc., and the whole site follows. If you change `--bg`, also update the matching values in `index.html` (`<meta name="theme-color" content="#060a0f">`) and in `js/main.js` (`THEME_COLORS`), which keep the browser toolbar and inline theme script in sync. The inline script in `index.html` and `js/main.js` both use the `rc-theme` storage key.
+The look is intentionally hand-made: paper grain, ink (`--ink`) borders, slightly irregular corners (`--wobble`), offset print shadows (`--shadow`), highlighter-marked tags (`--highlight`), wavy hover underlines and handwritten notes. Change `--accent`, `--bg`, `--surface`, `--heading`, `--ink`, etc., and the whole site follows. If you change `--bg`, also update the matching values in `index.html` (`<meta name="theme-color" content="#f7f1e5">`) and in `js/main.js` (`THEME_COLORS`), which keep the browser toolbar and inline theme script in sync. The inline script in `index.html` and `js/main.js` both use the `rc-theme` storage key. `resume.html` keeps its own small set of matching colors at the top of its `<style>` block.
 
-Fonts load from Google Fonts in the `<head>` of `index.html` and `resume.html`: **Space Grotesk** (headings), **Inter** (body), **Instrument Serif** italic (accent words) and **JetBrains Mono** (labels, tags, dates). Without a network connection they fall back to system fonts.
+Fonts load from Google Fonts in the `<head>` of `index.html` and `resume.html`: **Fraunces** (serif headings and italic accent words), **Karla** (body) and **Caveat** (handwritten labels, dates, captions and notes). Without a network connection they fall back to system fonts.
 
 ### Contact form
 
